@@ -1,0 +1,43 @@
+@ApiGestionBiblioteca_HostAddress = http://localhost:5219
+
+GET {{ApiGestionBiblioteca_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+@ApiGestionBiblioteca_HostAddress = http://localhost:5219
+
+GET {{ApiGestionBiblioteca_HostAddress}}/api/Libroes
+Accept: application/json
+
+###
+
+@ApiGestionBiblioteca_HostAddress = http://localhost:5219
+
+PUT {{ApiGestionBiblioteca_HostAddress}}/api/Libroes/5
+Content-Type: application/json
+{
+  "Id": 5,
+  "Titulo" : "Historia de dos ciudades",
+  "NombreUsuario" : "sofia",
+  "FechaPrestamo" : "2026-06-02",
+  "Devuelto" : true
+}
+###
+@ApiGestionBiblioteca_HostAddress = http://localhost:5219
+
+POST {{ApiGestionBiblioteca_HostAddress}}/api/Libroes
+Content-Type: application/json
+{
+  "Titulo" : "Historia de dos ciudades",
+  "NombreUsuario" : "sofia",
+  "FechaPrestamo" : "2026-06-02",
+  "Devuelto" : false
+}
+###
+
+@ApiGestionBiblioteca_HostAddress = http://localhost:5219
+
+DELETE {{ApiGestionBiblioteca_HostAddress}}/api/Libroes/5
+
+###
